@@ -19,6 +19,7 @@ HOMEFILES = \
 	.bashrc.d/nosystemd.sh \
 	.bashrc.d/podman.sh \
 	.bashrc.d/python.sh \
+	.bashrc.d/qt.sh \
 	.bashrc.d/tilix.sh \
 	.bashrc.d/vim.sh \
 	.bashrc.d/wget.sh \
