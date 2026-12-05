@@ -27,7 +27,6 @@ HOMEFILES = \
 	.clang-format \
 	.gitconfig \
 	.perltidyrc \
-	.ssh/id_ed25519.pub \
 	.ssh/allowed_signers \
 	.vimrc
 
